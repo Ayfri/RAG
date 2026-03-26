@@ -20,7 +20,7 @@ python-dotenv==1.1.1
 # web scraping
 beautifulsoup4==4.13.4
 html2text==2025.4.15
-requests==2.32.4
+requests==2.33.0
 
 # pretty logging
 rich==14.1.0

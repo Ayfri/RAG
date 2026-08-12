@@ -9,18 +9,18 @@ openai==1.99.9
 
 # api
 fastapi==0.116.1
-python-multipart==0.0.20
+python-multipart==0.0.26
 
 # server
 uvicorn[standard]==0.35.0
 
 # utils
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 
 # web scraping
 beautifulsoup4==4.13.4
 html2text==2025.4.15
-requests==2.32.4
+requests==2.33.0
 
 # pretty logging
 rich==14.1.0
